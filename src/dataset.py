@@ -5,8 +5,8 @@ from torchvision import datasets
 from torch.utils.data import TensorDataset, DataLoader
 from sklearn.model_selection import StratifiedShuffleSplit
 
-STUDENT_NAME = "Suggu Chandu"
-ROLL_NUMBER = "M26CSA017"
+STUDENT_NAME = "Naveen Pratap"
+ROLL_NUMBER = "M26CSE017"
 RANDOM_SEED = 26017
 
 CIFAR10_CLASSES = [
